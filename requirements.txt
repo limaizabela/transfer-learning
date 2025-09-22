@@ -1,0 +1,5 @@
+Python 3
+Google Colab
+TensorFlow / Keras
+Matplotlib (visualização)
+PIL (manipulação de imagem)
